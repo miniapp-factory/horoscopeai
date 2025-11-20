@@ -1,5 +1,6 @@
 import { description, title } from "@/lib/metadata";
 import { generateMetadata } from "@/lib/farcaster-embed";
+import Horoscope from "@/components/horoscope";
 
 export { generateMetadata };
 
@@ -8,6 +9,7 @@ export default function Home() {
   return (
     <main className="flex flex-col gap-3 place-items-center place-content-center px-4 grow">
       <span className="text-2xl">{title}</span>
+      <Horoscope />
       <span className="text-muted-foreground">{description}</span>
     </main>
   );
